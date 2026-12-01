@@ -1,0 +1,30 @@
+# Generated output
+.pio/
+.vscode/
+build/
+*.elf
+*.map
+*.o
+*.a
+*.log
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+# Credentials and local-only documentation
+secrets.h
+config.local.js
+.env
+.env.*
+!.env.example
+serviceAccountKey*.json
+*service-account*.json
+*firebase-adminsdk*.json
+private/
+private_docs/
+link_access.txt
+# OS/editor files
+Thumbs.db
+.DS_Store
+*.tmp
+*.bak
