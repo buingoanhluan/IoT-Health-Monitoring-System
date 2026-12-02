@@ -88,7 +88,7 @@ Read [local setup](docs/SETUP.md) and [security notes](docs/SECURITY.md) before 
 
 ## Team & individual contribution
 
-Group members: Võ Gia Triết, Phan Ngọc Như Quỳnh, Phạm Ngọc Quý, Bùi Ngô Anh Luân, Nguyễn Nhựt Thành. Supervisor: Trịnh Quốc Thanh. Individual contribution of **Bùi Ngô Anh Luân** (as documented in the final report assignment table): ESP32 programming, schematic design and sensor pin assignment. Web and AI were team contributions. The original CAD schematic is not included in the supplied final archive.
+Group members: Võ Gia Triết, Phan Ngọc Như Quỳnh, Phạm Ngọc Quý, Bùi Ngô Anh Luân, Nguyễn Nhựt Thành. Supervisor: Trịnh Quốc Thanh. Individual contribution of **Bùi Ngô Anh Luân**: ESP32 programming, schematic design and sensor pin assignment. Web and AI were team contributions. The original CAD schematic is not included in the supplied final archive.
 
 ## Documentation
 
